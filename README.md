@@ -1,12 +1,13 @@
-# Kairos Ecossistema
+<a href="https://kairoscalendar.com.br">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/painel-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/painel-light.png">
+    <img alt="Kairos Ecossistema. Organize seu tempo. Conecte sua equipe. Acesse o site oficial ou veja a descrição em texto abaixo." src="./assets/painel-light.png" width="940">
+  </picture>
+</a>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/capa-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/capa-light.png">
-  <img alt="KAIROS// — Organize seu tempo. Conecte sua equipe." src="./assets/capa-light.png" width="100%">
-</picture>
-
-[Conheça o Kairos](https://kairoscalendar.com.br)
+<details>
+<summary>Leia a apresentação do Kairos em texto</summary>
 
 ## O ecossistema
 
@@ -36,4 +37,6 @@ Os primeiros registros do projeto mostram uma aplicação web em HTML, CSS e Jav
 
 ### Infraestrutura e integrações
 
-<img src="./assets/docker.svg" width="19" height="19" alt=""> Docker &nbsp; <img src="./assets/render.svg" width="19" height="19" alt=""> Render &nbsp; <img src="./assets/vercel.svg" width="19" height="19" alt=""> Vercel &nbsp; <img src="./assets/cloudflare-turnstile.svg" width="19" height="19" alt=""> Cloudflare Turnstile &nbsp; <img src="./assets/pwa.svg" width="19" height="19" alt=""> PWA &nbsp; ⚙ Service Workers &nbsp; ♧ Web Push &nbsp; <img src="./assets/webrtc.svg" width="19" height="19" alt=""> WebRTC &nbsp; 
+<img src="./assets/docker.svg" width="19" height="19" alt=""> Docker &nbsp; <img src="./assets/render.svg" width="19" height="19" alt=""> Render &nbsp; <img src="./assets/vercel.svg" width="19" height="19" alt=""> Vercel &nbsp; <img src="./assets/cloudflare-turnstile.svg" width="19" height="19" alt=""> Cloudflare Turnstile &nbsp; <img src="./assets/pwa.svg" width="19" height="19" alt=""> PWA &nbsp; ⚙ Service Workers &nbsp; ♧ Web Push &nbsp; <img src="./assets/webrtc.svg" width="19" height="19" alt=""> WebRTC &nbsp;
+
+</details>
